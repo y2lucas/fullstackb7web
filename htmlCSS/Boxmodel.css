@@ -1,0 +1,13 @@
+
+
+.box1{
+    background-color: #ccc;
+    border: 10px solid black;
+    margin-bottom: 10px;
+    padding-bottom:10px;
+    width: 350px;
+    height: 350px;
+}
+.box2{
+    background-color: #999;
+}

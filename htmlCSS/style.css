@@ -1,0 +1,18 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+.campo{
+    width: 300px;
+    height: 40px;
+}
+
+#msg{
+    height: 100px;
+}
+
+form label{
+    font-weight: bold;
+    color: red;
+}
