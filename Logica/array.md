@@ -1,0 +1,2 @@
+# Array
+### São uma lista de valores que usamos quando queremos colocar vários valores em uma determinadda variável podemos adicionar String, Number e Bolean. Começamos a contar em uma array o primeiro item número de identificação como 0
