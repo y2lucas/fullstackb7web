@@ -1,0 +1,224 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #23332b;
+  background: #f1f4f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 64px 20px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  width: min(100%, 680px);
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #47765b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: clamp(2rem, 6vw, 2.7rem);
+  letter-spacing: -0.045em;
+}
+
+.intro {
+  margin-bottom: 0;
+  color: #68756d;
+  line-height: 1.6;
+}
+
+.card {
+  padding: 26px;
+  border: 1px solid #e6ebe7;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(34 55 42 / 5%);
+}
+
+.add-card {
+  margin-bottom: 16px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.task-form label {
+  display: block;
+  margin-bottom: 9px;
+  color: #536158;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.form-controls input {
+  min-width: 0;
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #dce4de;
+  border-radius: 8px;
+  color: inherit;
+  outline: none;
+}
+
+.form-controls input:focus {
+  border-color: #3d7652;
+  box-shadow: 0 0 0 3px rgb(61 118 82 / 14%);
+}
+
+.form-controls input::placeholder {
+  color: #9aa59d;
+}
+
+.button {
+  min-height: 44px;
+  padding: 0 17px;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button:focus-visible {
+  outline: 3px solid #9ac5a7;
+  outline-offset: 2px;
+}
+
+.button-primary {
+  background: #28613d;
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: #1e5031;
+}
+
+.list-card {
+  min-height: 150px;
+}
+
+.list-heading h2 {
+  margin-bottom: 8px;
+}
+
+.empty-message {
+  margin: 15px 0 0;
+  color: #7a867e;
+  font-size: 0.95rem;
+}
+
+.empty-message[hidden] {
+  display: none;
+}
+
+.task-list {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #edf0ed;
+  border-radius: 9px;
+}
+
+.task-checkbox {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  accent-color: #28613d;
+  cursor: pointer;
+}
+
+.task-text {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+
+.task-text.completed {
+  color: #87918a;
+  text-decoration: line-through;
+}
+
+.button-delete {
+  min-height: 36px;
+  padding: 0 11px;
+  background: #28613d;
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+.button-delete:hover {
+  background: #1e5031;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 40px 16px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .form-controls {
+    flex-direction: column;
+  }
+
+  .form-controls .button {
+    width: 100%;
+  }
+}

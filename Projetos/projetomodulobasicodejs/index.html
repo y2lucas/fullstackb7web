@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f1f4f2">
+  <title>Minha lista de tarefas</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="page-header">
+      <p class="eyebrow">ORGANIZE SEU DIA</p>
+      <h1>Minha lista de tarefas</h1>
+      <p class="intro">Anote o que precisa fazer e acompanhe seu progresso.</p>
+    </header>
+
+    <section class="card add-card" aria-labelledby="add-title">
+      <h2 id="add-title">Adicionar tarefa</h2>
+      <form id="task-form" class="task-form">
+        <label for="task-input">O que você precisa fazer?</label>
+        <div class="form-controls">
+          <input
+            id="task-input"
+            name="task"
+            type="text"
+            placeholder="Ex.: estudar JavaScript"
+            autocomplete="off"
+            required
+          >
+          <button class="button button-primary" type="submit">Adicionar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card list-card" aria-labelledby="list-title">
+      <div class="list-heading">
+        <h2 id="list-title">Suas tarefas</h2>
+      </div>
+      <p id="empty-message" class="empty-message">Nenhuma tarefa por aqui. Adicione a primeira!</p>
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+    </section>
+  </main>
+</body>
+</html>
