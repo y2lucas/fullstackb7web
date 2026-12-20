@@ -1,0 +1,19 @@
+{
+  "name": "nodejstypscript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "scriptdeteste.js",
+  "scripts": {
+    "conta1": "node teste1.js",
+    "conta2": "node teste2.js",
+    "conta-todos": "node teste1.js && node teste2.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "date-fns": "^4.4.0"
+  }
+}
+

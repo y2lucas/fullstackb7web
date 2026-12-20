@@ -1,0 +1,5 @@
+Modos de scripts
+-Dev: Rodar o projeto em modo desenvolvimento que mostra quando está com erro
+-Build: Compilar o projeto e preparar ele pra colocar no ar
+-Start: Iniciar o projeto compilado
+-Test: Rodar os testes e verificar se o código está correto
