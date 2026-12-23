@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Registre despesas pessoais e acompanhe seus gastos por categoria."
+    />
+    <title>Painel de Despesas</title>
+  </head>
+  <body>
+    <div id="app" class="layout">
+      <aside class="sidebar">
+        <div>
+          <p class="sidebar__eyebrow">Visão geral</p>
+          <h1>Painel de Despesas</h1>
+        </div>
+
+        <section class="total-geral" aria-labelledby="total-geral-titulo">
+          <h2 id="total-geral-titulo">Total geral</h2>
+          <p id="total-geral">R$ 0,00</p>
+        </section>
+
+        <section aria-labelledby="totais-titulo">
+          <h2 id="totais-titulo">Por categoria</h2>
+          <ul id="totais-por-categoria" class="totais">
+            <li>
+              <span>Alimento</span>
+              <strong data-total-categoria="alimento">R$ 0,00</strong>
+            </li>
+            <li>
+              <span>Transporte</span>
+              <strong data-total-categoria="transporte">R$ 0,00</strong>
+            </li>
+            <li>
+              <span>Lazer</span>
+              <strong data-total-categoria="lazer">R$ 0,00</strong>
+            </li>
+            <li>
+              <span>Saúde</span>
+              <strong data-total-categoria="saúde">R$ 0,00</strong>
+            </li>
+            <li>
+              <span>Outros</span>
+              <strong data-total-categoria="outros">R$ 0,00</strong>
+            </li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="conteudo">
+        <section class="card" aria-labelledby="nova-despesa-titulo">
+          <div class="card__cabecalho">
+            <p class="eyebrow">Nova entrada</p>
+            <h2 id="nova-despesa-titulo">Adicionar despesa</h2>
+          </div>
+
+          <form id="form-despesa" novalidate>
+            <div class="campo campo--titulo">
+              <label for="titulo">Título</label>
+              <input
+                id="titulo"
+                name="titulo"
+                type="text"
+                placeholder="Ex.: Compras do mês"
+                autocomplete="off"
+                aria-describedby="titulo-erro"
+              />
+              <p id="titulo-erro" class="campo__erro" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label for="valor">Valor</label>
+              <div class="valor-input">
+                <span aria-hidden="true">R$</span>
+                <input
+                  id="valor"
+                  name="valor"
+                  type="number"
+                  min="0.01"
+                  step="0.01"
+                  placeholder="0,00"
+                  inputmode="decimal"
+                  aria-describedby="valor-erro"
+                />
+              </div>
+              <p id="valor-erro" class="campo__erro" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label for="categoria">Categoria</label>
+              <select
+                id="categoria"
+                name="categoria"
+                aria-describedby="categoria-erro"
+              >
+                <option value="">Selecione</option>
+                <option value="alimento">Alimento</option>
+                <option value="transporte">Transporte</option>
+                <option value="lazer">Lazer</option>
+                <option value="saúde">Saúde</option>
+                <option value="outros">Outros</option>
+              </select>
+              <p id="categoria-erro" class="campo__erro" aria-live="polite"></p>
+            </div>
+
+            <button type="submit">Adicionar despesa</button>
+          </form>
+        </section>
+
+        <section class="despesas" aria-labelledby="despesas-titulo">
+          <div class="despesas__cabecalho">
+            <div>
+              <p class="eyebrow">Histórico</p>
+              <h2 id="despesas-titulo">Despesas adicionadas</h2>
+            </div>
+            <span id="contador-despesas">0 despesas</span>
+          </div>
+
+          <p id="lista-vazia" class="lista-vazia">
+            Nenhuma despesa registrada.
+          </p>
+          <ul id="lista-despesas" class="lista-despesas"></ul>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
