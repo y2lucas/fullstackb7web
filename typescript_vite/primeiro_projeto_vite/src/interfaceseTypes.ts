@@ -1,14 +1,13 @@
 
-
-type Produto ={
+type Produto = {
     nome:string;
-    preco:number;
-    TemProduto:boolean;
+    valor:number;
+    temProduto:boolean;
 }
 
-let produto: Produto[] = [
-    {nome:"Mouser",preco:150,TemProduto:true},
-    {nome:"Teclado",preco:200,TemProduto:false}
-]
+let produto:Produto[] = [
+{nome:"Mouse",valor:150,temProduto:true},
+{nome:"Teclado",valor:200,temProduto:false}
+];
 
 console.log(produto);
