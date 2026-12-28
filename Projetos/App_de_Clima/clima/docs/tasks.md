@@ -23,9 +23,9 @@ Este documento divide a implementação do PRD em tarefas incrementais. Cada tar
 
 **PRD:** §3.1, §3.5
 
-- [ ] Remover código de exemplo do Vite (`counter.ts` e referências).
-- [ ] Criar a estrutura de pastas sugerida no PRD (`services/`, `utils/`, `types/`, `assets/`).
-- [ ] Garantir que `npm run build` conclui sem erros.
+- [X] Remover código de exemplo do Vite (`counter.ts` e referências).
+- [X] Criar a estrutura de pastas sugerida no PRD (`services/`, `utils/`, `types/`, `assets/`).
+- [X] Garantir que `npm run build` conclui sem erros.
 
 **Critérios de aprovação:**
 - Estrutura `src/` corresponde à §3.5 do PRD.
@@ -38,8 +38,8 @@ Este documento divide a implementação do PRD em tarefas incrementais. Cada tar
 
 **PRD:** §3.3, §3.4, §4.5
 
-- [ ] Criar `src/types/weather.ts` com interfaces para respostas da API (geocoding, forecast) e para `CombinedWeatherData`.
-- [ ] Habilitar strict mode no `tsconfig` (se ainda não estiver).
+- [X] Criar `src/types/weather.ts` com interfaces para respostas da API (geocoding, forecast) e para `CombinedWeatherData`.
+- [X] Habilitar strict mode no `tsconfig` (se ainda não estiver).
 
 **Critérios de aprovação:**
 - Interfaces cobrem os campos usados nas §3.3.1 e §3.3.2 do PRD.
@@ -53,7 +53,7 @@ Este documento divide a implementação do PRD em tarefas incrementais. Cada tar
 
 **PRD:** §2.5
 
-- [ ] Criar `src/utils/weatherCode.ts` com função que recebe um código WMO e retorna descrição em português.
+- [X] Criar `src/utils/weatherCode.ts` com função que recebe um código WMO e retorna descrição em português.
 
 **Critérios de aprovação:**
 - Todos os códigos da tabela §2.5 do PRD retornam a descrição correta.
@@ -66,7 +66,7 @@ Este documento divide a implementação do PRD em tarefas incrementais. Cada tar
 
 **PRD:** §2.6
 
-- [ ] Criar `src/utils/windDirection.ts` com função que converte graus em direção cardinal.
+- [X] Criar `src/utils/windDirection.ts` com função que converte graus em direção cardinal.
 
 **Critérios de aprovação:**
 - Intervalos de graus seguem exatamente a tabela §2.6 do PRD (incluindo bordas como 337.5°–360° → N).
